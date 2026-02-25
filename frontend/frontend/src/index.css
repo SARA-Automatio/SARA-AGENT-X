@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+
+@theme {
+  --color-primary: #6366f1;
+  --color-background-light: #f8fafc;
+  --color-background-dark: #0f172a;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Inter", sans-serif;
+}
+
+/* ── Liquid Glass ── */
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(203, 213, 225, 0.7);
+  box-shadow:
+    0 1px 3px 0 rgba(0, 0, 0, 0.08),
+    0 4px 14px 0 rgba(0, 0, 0, 0.08),
+    0 16px 48px -8px rgba(0, 0, 0, 0.12);
+}
+
+.liquid-glass:hover {
+  box-shadow:
+    0 1px 3px 0 rgba(0, 0, 0, 0.08),
+    0 8px 20px 0 rgba(0, 0, 0, 0.10),
+    0 24px 60px -10px rgba(0, 0, 0, 0.16);
+}
+
+.liquid-card {
+  background: #ffffff;
+  border: 1px solid rgba(203, 213, 225, 0.7);
+  border-left: 3px solid rgba(99, 102, 241, 0.35);
+  box-shadow:
+    0 2px 8px 0 rgba(0, 0, 0, 0.07),
+    0 10px 30px -6px rgba(0, 0, 0, 0.10);
+  transition: all 0.3s ease;
+}
+
+/* ── Mesh Gradient Background — darker so cards pop ── */
+.mesh-gradient {
+  background-color: #eef1f6;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.18) 0, transparent 50%),
+    radial-gradient(at 50% 0%, rgba(139, 92, 246, 0.12) 0, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(236, 72, 153, 0.12) 0, transparent 50%);
+}
+
+/* ── Utility animations ── */
+.status-pulse {
+  animation: pulse-anim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-anim {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .5;
+  }
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fabIn {
+  from {
+    opacity: 0;
+    transform: scale(0.75) translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes cursorBlink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ── Global resets ── */
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* ── Hide scrollbars ── */
+.overflow-y-auto::-webkit-scrollbar,
+.overflow-x-auto::-webkit-scrollbar,
+textarea::-webkit-scrollbar,
+pre::-webkit-scrollbar,
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
