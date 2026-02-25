@@ -17,3 +17,9 @@ npm-debug.log*
 # OS files
 .DS_Store
 Thumbs.db
+
+# Exclude other project folders — only backend/ and frontend/frontend/ should be tracked
+AgentX/
+Sara Light/
+backend  7/
+frontend/frontend/node_modules/
