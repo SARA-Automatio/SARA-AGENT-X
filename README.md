@@ -127,13 +127,13 @@ npm run dev
 
 ## 🤖 Agent Pipeline Overview
 
-| Agent | Role | Model |
-|---|---|---|
-| Agent 1 | Idea Analysis & Market Research | llama-3.3-70b |
-| Agent 2 | Execution Plan | llama-3.3-70b |
-| Agent 3 | Technical Architecture | llama-3.3-70b |
-| Agent 4 | Task Breakdown | llama-3.1-8b |
-| Agent 5 | Asset Generation (deliverables) | llama-3.3-70b |
+| Agent | Role |
+|---|---|
+| Agent 1 | Idea Analysis & Market Research |
+| Agent 2 | Execution Plan |
+| Agent 3 | Technical Architecture |
+| Agent 4 | Task Breakdown |
+| Agent 5 | Asset Generation (deliverables) |
 
 Each agent waits for user approval before the next one starts.
 
